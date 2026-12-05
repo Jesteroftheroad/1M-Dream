@@ -1,0 +1,90 @@
+{
+  "voice": "en-GB-RyanNeural",
+  "rate": "+6%",
+  "beats": [
+    {
+      "id": "hook",
+      "sentences": [
+        {
+          "scene": "title",
+          "text": "Manchester United three, Coventry City one."
+        },
+        {
+          "scene": "title",
+          "text": "A fan protest at Carrington blocked the team bus for around three hours."
+        },
+        {
+          "scene": "title",
+          "text": "Kickoff was delayed by more than ninety minutes. Then United took off."
+        }
+      ]
+    },
+    {
+      "id": "blitz",
+      "sentences": [
+        {
+          "scene": "g1",
+          "text": "Eighth minute. Bruno Fernandes plays a forty-yard ball over the top, and Cunha finishes. One-nil."
+        },
+        {
+          "scene": "g2",
+          "text": "A hundred and eighteen seconds later, Bruno gets to the byline and pulls a low cutback across. Cunha again. Two-nil."
+        },
+        {
+          "scene": "g3",
+          "text": "Thirtieth minute. Diogo Dalot sets up Bruno, and he lashes it into the roof of the net. Three-nil."
+        },
+        {
+          "scene": "ht",
+          "text": "Mbeumo had hit the post in the second minute, and had another goal ruled out for offside just before the break."
+        },
+        {
+          "scene": "ht",
+          "text": "Two assists and a goal for Bruno. Three-nil at half time."
+        }
+      ]
+    },
+    {
+      "id": "wobble",
+      "sentences": [
+        {
+          "scene": "sh",
+          "text": "The second half was a different story."
+        },
+        {
+          "scene": "sh",
+          "text": "Fifty-third minute. Cunha catches Jack Rudoni with a high challenge in the box, and Rudoni scores the penalty. Three-one."
+        },
+        {
+          "scene": "sh",
+          "text": "Late on, Lammens had to make big saves, including one from Thomas-Asante's acrobatic volley."
+        },
+        {
+          "scene": "sh",
+          "text": "For a while, the old United nearly let Coventry back in."
+        }
+      ]
+    },
+    {
+      "id": "verdict",
+      "sentences": [
+        {
+          "scene": "verdict",
+          "text": "But they held on. Pochettino's first win."
+        },
+        {
+          "scene": "verdict",
+          "text": "The club-record eleven-match winless run in the Premier League is over."
+        },
+        {
+          "scene": "verdict",
+          "text": "First league win since August. United move up to eighteenth, on eleven points."
+        },
+        {
+          "scene": "verdict",
+          "text": "And it came from Bruno and Cunha."
+        }
+      ]
+    }
+  ]
+}
